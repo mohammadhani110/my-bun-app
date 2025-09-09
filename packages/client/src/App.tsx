@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 
 import './App.css'
+import { Button } from './components/ui/button';
 
 function App() {
   const [message, setMessage] = useState('');
@@ -11,8 +12,9 @@ function App() {
       .catch(error => console.error('Error fetching message:', error));
   }, []);
   return (
-    <div className="App">
-      <h1 className='text-2xl font-bold p-4'>{message || 'Loading...'}</h1>
+    <div className="p-4">
+      <h1 className='text-2xl font-bold'>{message || 'Loading...'}</h1>
+      <Button >Click me!</Button>
     </div>
   )
 }
