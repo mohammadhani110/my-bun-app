@@ -14,7 +14,7 @@ function App() {
    return (
       <div className="p-4">
          <h1 className="text-2xl font-bold">{message || 'Loading...'}</h1>
-         <Button>Click me!</Button>
+         <Button>Click me</Button>
       </div>
    );
 }
